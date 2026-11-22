@@ -9,13 +9,14 @@ brew tap CaoHaoran-Dev/apptap
 brew trust CaoHaoran-Dev/apptap
 ```
 
-## Available Casks
+## Available Casks/Formula
 
-| Casks | Description |
+| Casks/Formula | Description |
 |---|---|
 | `runprocess` | A Spotlight-style command launcher for macOS with a translucent interface and menu bar integration. |
 | `runprocess-preview` | Preview version of RunProcess. |
 | `swift-zip-manager` | macOS archive file manager, built with Swift + SwiftUI. |
+| `fucklang` | A Turing-complete scripting language with an unconventional keyword set. |
 
 ## License
 
