@@ -14,6 +14,7 @@ brew trust CaoHaoran-Dev/apptap
 | Casks | Description |
 |---|---|
 | `runprocess` | A Spotlight-style command launcher for macOS with a translucent interface and menu bar integration. |
+| `runprocess-preview` | Preview version of RunProcess. |
 | `swift-zip-manager` | macOS archive file manager, built with Swift + SwiftUI. |
 
 ## License
