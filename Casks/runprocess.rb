@@ -1,8 +1,8 @@
 cask "runprocess" do
-  version "3.6.0"
-  sha256 "e9e7136835f9af420a12ef6927e820d20b2021d5031ecc3937703918b9a8aefc"
+  version "3.6.2"
+  sha256 "831fcc7e015a2ed2e7ff183db7037952e4984218cca324b7150092a46940dfa3"
 
-  url "https://github.com/CaoHaoran-Dev/RunProcess/releases/download/v3.6.0/RunProcess-3.6.0.zip"
+  url "https://github.com/CaoHaoran-Dev/RunProcess/releases/download/v3.6.2/RunProcess-3.6.2.zip
   name "RunProcess"
   desc "A Spotlight-style command launcher for macOS"
   homepage "https://github.com/CaoHaoran-Dev/RunProcess"
